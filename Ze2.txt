@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Highrock State Roleplay</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #0b0f19;
+      color: #e0e6f0;
+    }
+    header {
+      background-color: #111829;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 3px solid #2f4bff;
+    }
+    h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 15px;
+      background-color: #141c33;
+      border-bottom: 2px solid #2f4bff;
+    }
+    nav a {
+      color: #9db5ff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+    nav a:hover {
+      color: #ffffff;
+      text-shadow: 0 0 5px #2f4bff;
+    }
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      background-color: #111829;
+      padding: 25px;
+      border-radius: 10px;
+      border: 1px solid #2f4bff;
+      box-shadow: 0 0 10px rgba(47, 75, 255, 0.3);
+    }
+    h2 {
+      color: #9db5ff;
+      text-transform: uppercase;
+      border-bottom: 2px solid #2f4bff;
+      padding-bottom: 5px;
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    ul li::before {
+      content: "• ";
+      color: #2f4bff;
+    }
+    .button {
+      display: inline-block;
+      padding: 10px 18px;
+      background-color: #2f4bff;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+    .button:hover {
+      background-color: #445dff;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      background-color: #111829;
+      border-top: 2px solid #2f4bff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Highrock State Roleplay</h1>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#links">Links</a>
+    <a href="#departments">Departments</a>
+    <a href="#join">Join Server</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Highrock State Roleplay</h2>
+    <p>Welcome to Highrock State Roleplay, an advanced and professional ER:LC private server experience. We provide immersive roleplay scenarios, dedicated staff, and high-standard law enforcement and civilian operations.</p>
+  </section>
+
+  <section id="links">
+    <h2>Official Links</h2>
+    <ul>
+      <li><a class="button" href="https://www.youtube.com/@HighRockRPOfficial" target="_blank">YouTube Channel</a></li>
+      <br>
+      <li><a class="button" href="https://discord.gg/dU64BBC3Tq" target="_blank">Discord Server</a></li>
+      <br>
+      <li><a class="button" href="https://melonly.xyz/forms/7324577008048934912" target="_blank">Ban Appeal Form</a></li>
+      <br>
+      <li><a class="button" href="https://www.roblox.com/communities/34907626/Highrock-State-Roleplay-ERLC#!/about" target="_blank">Roblox Group</a></li>
+    </ul>
+  </section>
+
+  <section id="departments">
+    <h2>Whitelisted Departments</h2>
+    <ul>
+      <li>News Team</li>
+      <li>Department of Homeland Security</li>
+      <li>Federal Protective Agency</li>
+      <li>Secret Service</li>
+      <li>Argent Private Forces</li>
+      <li>Highrock Department of Public Safety</li>
+    </ul>
+  </section>
+
+  <section id="join">
+    <h2>How to Join</h2>
+    <p><strong>In-game Join Code:</strong> HSR</p>
+    <p><a class="button" href="https://policeroleplay.community/join?code=HSR&placeId=2534724415" target="_blank">Direct Join Server</a></p>
+  </section>
+
+  <footer>
+    <p>Highrock State Roleplay • ER:LC Private Server</p>
+  </footer>
+</body>
+</html>
